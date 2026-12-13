@@ -1,0 +1,23 @@
+name = "conjectureChecks"
+version = "1.0.0"
+defaultTargets = ["Sun", "Waldschmidt", "Wiener"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Sun"
+globs = ["Sun.+"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Waldschmidt"
+globs = ["Waldschmidt.+"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Wiener"
+globs = ["Wiener.+"]
+leanOptions = { warningAsError = true }

@@ -1,0 +1,9 @@
+/.lake/
+*.olean
+*.olean.*
+*.ilean
+*.trace
+*.py[cod]
+__pycache__/
+.DS_Store
+Wiener/Fresh.txt

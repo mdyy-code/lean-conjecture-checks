@@ -1,0 +1,25 @@
+n=2 centroidRooted=1 duplicates=0 freeTrees=1 minusOneRepeatFree=0 sieve=0,0,0,0
+n=3 centroidRooted=1 duplicates=0 freeTrees=1 minusOneRepeatFree=0 sieve=0,0,0,0
+n=4 centroidRooted=2 duplicates=0 freeTrees=2 minusOneRepeatFree=0 sieve=0,0,0,0
+n=5 centroidRooted=3 duplicates=0 freeTrees=3 minusOneRepeatFree=0 sieve=0,0,0,0
+n=6 centroidRooted=7 duplicates=1 freeTrees=6 minusOneRepeatFree=0 sieve=0,0,0,0
+n=7 centroidRooted=11 duplicates=0 freeTrees=11 minusOneRepeatFree=0 sieve=0,0,0,0
+n=8 centroidRooted=29 duplicates=6 freeTrees=23 minusOneRepeatFree=0 sieve=0,0,0,0
+n=9 centroidRooted=47 duplicates=0 freeTrees=47 minusOneRepeatFree=2 sieve=0,0,0,0
+n=10 centroidRooted=142 duplicates=36 freeTrees=106 minusOneRepeatFree=0 sieve=0,0,0,0
+n=11 centroidRooted=235 duplicates=0 freeTrees=235 minusOneRepeatFree=0 sieve=0,0,0,0
+n=12 centroidRooted=741 duplicates=190 freeTrees=551 minusOneRepeatFree=0 sieve=0,0,0,0
+n=13 centroidRooted=1301 duplicates=0 freeTrees=1301 minusOneRepeatFree=0 sieve=1,0,0,0
+n=14 centroidRooted=4287 duplicates=1128 freeTrees=3159 minusOneRepeatFree=0 sieve=9,0,0,0
+n=15 centroidRooted=7741 duplicates=0 freeTrees=7741 minusOneRepeatFree=0 sieve=8,0,0,0
+n=16 centroidRooted=25875 duplicates=6555 freeTrees=19320 minusOneRepeatFree=54 sieve=20,0,0,0
+n=17 centroidRooted=48629 duplicates=0 freeTrees=48629 minusOneRepeatFree=0 sieve=63,0,0,0
+n=18 centroidRooted=164622 duplicates=40755 freeTrees=123867 minusOneRepeatFree=0 sieve=129,0,0,0
+n=19 centroidRooted=317955 duplicates=0 freeTrees=317955 minusOneRepeatFree=0 sieve=312,0,0,0
+n=20 centroidRooted=1081186 duplicates=258121 freeTrees=823065 minusOneRepeatFree=0 sieve=967,2,0,0
+n=21 centroidRooted=2144505 duplicates=0 freeTrees=2144505 minusOneRepeatFree=0 sieve=2156,3,0,0
+n=22 centroidRooted=7319317 duplicates=1695561 freeTrees=5623756 minusOneRepeatFree=0 sieve=7160,9,0,0
+n=23 centroidRooted=14828074 duplicates=0 freeTrees=14828074 minusOneRepeatFree=0 sieve=14627,14,0,0
+n=24 centroidRooted=50654892 duplicates=11354995 freeTrees=39299897 minusOneRepeatFree=0 sieve=50025,32,0,0
+n=25 centroidRooted=104636890 duplicates=0 freeTrees=104636890 minusOneRepeatFree=171460 sieve=103363,547,465,465
+PASS. Reciprocal sieve reproduces every final survivor and all tree counts.
